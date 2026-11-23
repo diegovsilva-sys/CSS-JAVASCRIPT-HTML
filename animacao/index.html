@@ -1,19 +1,23 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Flappy Bird Clone</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Pula Pula Obstáculos</h1>
-    <p>⬅️​➡️ para andar e ⬆️​ para pular</p>
+    <h1>Flappy Bird Clone</h1>
 
-    <div id="cenario">
-        <div id="boneco">🧍​</div>
-        <div id="obstaculo">🌳​</div>
+    <div id="ui-container">
+        <h2>Pontos: <span id="score">0</span></h2>
+        <h2>Recorde: <span id="highScore">0</span></h2>
+    </div>
+    
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+    
+    <div id="controls">Pressione <b>ESPAÇO</b>, <b>SETA PARA CIMA</b> ou <b>CLIQUE</b> para bater as asas!</div>
 
-<script src="js/script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
