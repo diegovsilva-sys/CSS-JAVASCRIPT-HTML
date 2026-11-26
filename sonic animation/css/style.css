@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.area-jogo {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../assets/fundo ori.jpg');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.placar {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.caixa-pontos {
+    background-color: rgba(0, 20, 60, 0.8);
+    border: 3px solid #ffd700;
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: white;
+    text-align: center;
+    min-width: 120px;
+}
+
+.caixa-pontos span {
+    display: block;
+    font-size: 12px;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.caixa-pontos strong {
+    font-size: 28px;
+}
+
+.sonic {
+    position: absolute;
+    bottom: 22vh;
+    left: 120px;
+    width: 130px;
+    size: 130px;
+}
+
+.bolinha-inimigo {
+    position: absolute;
+    bottom: 21.5vh;
+    right: -80px;
+    width: 65px;
+    height: 65px;
+    background-image : url('../assets/Motobug.webp');
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+
+.animar {
+    animation: moverBolinha 2.4s linear infinite;
+}
+
+@keyframes moverBolinha {
+    0% {
+        right: -80px;
+    }
+    100% {
+        right: 105vw;
+    }
+}
+
+.dica {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+}
